@@ -1,0 +1,16 @@
+/* Who can open an asset. The groups show once "Only these groups" is chosen. */
+fieldset.asset_access { margin: 0 0 0.75em; padding: 6px 10px; border: 1px solid #c5ccd1; border-radius: 4px; text-align: left; }
+fieldset.asset_access label { display: block; margin: 3px 0; font-size: 12px; font-weight: normal; }
+#content fieldset.asset_access label, div.popup fieldset.asset_access label { display: block; font-size: 12px; font-weight: normal; }
+.asset_access_groups { max-height: 130px; margin: 4px 0 0 20px; overflow-y: auto; }
+fieldset.asset_access:not(:has(input[value="groups"]:checked)) .asset_access_groups { display: none; }
+.asset_limit, .asset_mismatch { display: block; margin: 0 0 5px; overflow: hidden; font-size: 11px; text-overflow: ellipsis; color: #555; }
+.asset_limit { white-space: nowrap; }
+.asset_mismatch { color: #a03000; }
+.asset_access_details { margin-top: 6px; font-size: 11px; }
+.asset_access_details summary { cursor: pointer; color: #333; }
+.asset_grid li.asset:has(.asset_access_details[open]) { width: 240px; }
+/* In a file's white card on the page form, without Radiant's grey box. */
+#content .asset_grid fieldset.asset_access { margin: 6px 0 0; padding: 4px 8px 8px; border: 1px solid #c5ccd1; border-radius: 4px; background: none; box-shadow: none; }
+#content .asset_grid fieldset.asset_access legend { position: static; margin: 0; padding: 0 4px; font-size: 11px; color: #333; }
+#content .asset_grid fieldset.asset_access label { position: static; margin: 3px 0; color: #333; text-shadow: none; }

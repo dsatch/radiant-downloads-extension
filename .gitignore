@@ -1,2 +1,4 @@
-spec/spec_report.html
+/.bundle/
+/vendor/bundle/
+/pkg/
 .DS_Store

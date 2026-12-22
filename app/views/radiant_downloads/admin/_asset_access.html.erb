@@ -1,0 +1,8 @@
+<%# On the Assets tab's forms. %>
+<% include_stylesheet "radiant_downloads/admin" %>
+<% if @asset.new_record? || viewer.may_limit?(@asset) %>
+  <%= render "radiant_downloads/admin/access", prefix: "asset", asset: @asset, groups: viewer.groups %>
+  <p class="desc"><%= t("radiant_downloads.email_note") %></p>
+<% else %>
+  <p><%= t("radiant_downloads.who") %> <%= limit_words(@asset) %></p>
+<% end %>

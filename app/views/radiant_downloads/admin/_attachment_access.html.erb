@@ -1,0 +1,14 @@
+<%# With an asset on the page form. %>
+<% include_stylesheet "radiant_downloads/admin" %>
+<% if asset.limited? && page && !asset.open_to_all_of?(page) %>
+  <span class="asset_mismatch"><%= t("radiant_downloads.mismatch") %></span>
+<% end %>
+<% if viewer.may_limit?(asset, page) %>
+  <details class="asset_access_details">
+    <summary><%= asset.limited? ? "🔒 #{limit_words(asset)}" : t("radiant_downloads.anyone") %></summary>
+    <%= hidden_field_tag "asset_limits[#{asset.id}][was]", asset.limit_mark, id: nil %>
+    <%= render "radiant_downloads/admin/access", prefix: "asset_limits[#{asset.id}]", asset:, groups: viewer.groups(page) %>
+  </details>
+<% else %>
+  <%= asset_note(asset) %>
+<% end %>

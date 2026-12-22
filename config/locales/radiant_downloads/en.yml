@@ -1,0 +1,21 @@
+en:
+  activerecord:
+    errors:
+      models:
+        radiant_clipped/asset:
+          attributes:
+            base:
+              no_groups: "Choose at least one group that can open the file."
+  radiant_downloads:
+    who: "Who can open this file?"
+    anyone: "Anyone"
+    signed_in: "Anyone signed in"
+    groups: "Only these groups"
+    nobody: "Nobody: its groups are gone"
+    limited: "Limited"
+    restricted_page: "This page is only for some groups, but a file open to anyone can be opened by anyone who has its address."
+    email_note: "A limited picture doesn't show in emails."
+    mismatch: "Some people who can see this page can't open this file."
+    not_limited: "Who can open %{files} wasn't changed: choose at least one group."
+    sign_in: "Please sign in to open that file."
+    denied: "Sorry: that file is for other groups."

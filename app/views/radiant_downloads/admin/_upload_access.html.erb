@@ -1,0 +1,9 @@
+<%# In the page form's upload popup. A new page's groups are those above it. %>
+<% include_stylesheet "radiant_downloads/admin" %>
+<% there = page.persisted? ? page : page.parent %>
+<%= hidden_field_tag "for_page", there&.id, id: nil %>
+<%= render "radiant_downloads/admin/access", prefix: "asset", asset: RadiantClipped::Asset.new, groups: viewer.groups(there) %>
+<p class="desc">
+  <% if there&.restricted? %><%= t("radiant_downloads.restricted_page") %><% end %>
+  <%= t("radiant_downloads.email_note") %>
+</p>

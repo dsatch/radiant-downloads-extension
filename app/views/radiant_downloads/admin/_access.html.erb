@@ -1,0 +1,15 @@
+<%# Who can open a file. prefix: the fields' name; groups: those to choose from. %>
+<fieldset class="asset_access">
+  <legend><%= t("radiant_downloads.who") %></legend>
+  <% RadiantDownloads::LimitedAsset::CHOICES.each do |choice| %>
+    <% next if choice == "groups" && groups.empty? %>
+    <label><%= radio_button_tag "#{prefix}[access]", choice, asset.access == choice, id: nil %> <%= t("radiant_downloads.#{choice}") %></label>
+  <% end %>
+  <% if groups.any? %>
+    <div class="asset_access_groups">
+      <% groups.each do |group| %>
+        <label><%= check_box_tag "#{prefix}[group_ids][]", group.id, asset.group_ids.include?(group.id), id: nil %> <%= group.name %></label>
+      <% end %>
+    </div>
+  <% end %>
+</fieldset>
