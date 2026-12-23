@@ -19,7 +19,7 @@ A limited picture doesn't show in emails, as nobody is signed in there.
 
 ## Who can limit files
 
-Administrators and designers can limit any file to any group. Any other Radiant user, such as a branch administrator with the [page permissions extension](https://github.com/dsatch/radiant-page_reader_group_permissions-extension):
+Administrators and designers can limit any file to any group. Any other Radiant user, such as a group admin with the [page permissions extension](https://github.com/dsatch/radiant-page_reader_group_permissions-extension):
 
 - is shown only the files their reader can open, and those they uploaded;
 - can limit files they uploaded, to groups they're in or the groups of a page they can edit;

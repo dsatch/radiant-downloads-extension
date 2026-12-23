@@ -1,7 +1,7 @@
 module RadiantDownloads
   # A Radiant user, for what they may do with limited assets.
   # Administrators and designers can do anything. Anyone else, such as a
-  # branch administrator, sees the files their reader can open and those
+  # group admin, sees the files their reader can open and those
   # they uploaded, and can limit the ones they uploaded, to groups they're
   # in or groups of a page they can edit.
   class Viewer
