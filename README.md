@@ -54,3 +54,13 @@ Each becomes an asset with the same groups. One with no groups was for anyone si
 ## Tests
 
     bundle exec rake
+
+## Acknowledgements
+
+William Ross of spanner ltd wrote the original. Benny Degezelle worked on it after that. Rails 8 version by Dean Satchell.
+
+Released by its author under the same terms as Rails and Radiant, which is the MIT licence.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).

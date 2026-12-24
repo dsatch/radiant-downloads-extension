@@ -7,6 +7,7 @@ Gem::Specification.new do |spec|
   spec.homepage    = "https://github.com/dsatch/radiant-downloads-extension"
   spec.summary     = "Files for reader groups in Radiant CMS."
   spec.description = "Limits who can open an asset to signed-in readers, or to readers in some groups, on Rails 8."
+  spec.license     = "MIT"
 
   spec.required_ruby_version = ">= 3.3"
 
@@ -17,6 +18,6 @@ Gem::Specification.new do |spec|
   spec.add_dependency "radiant_reader"
 
   spec.files = Dir.chdir(File.expand_path(__dir__)) do
-    Dir["{app,config,db}/**/*", "lib/**/*", "README.md"]
+    Dir["{app,config,db}/**/*", "lib/**/*", "LICENSE", "README.md"]
   end
 end
