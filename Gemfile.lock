@@ -9,7 +9,7 @@ GIT
 
 GIT
   remote: https://github.com/dsatch/radiant-page_reader_group_permissions-extension.git
-  revision: adfa70b2cc160ff5a8b9380576427ecf9fc8fadd
+  revision: b535f4848353ddbcb6c66ab55857ccf5ef5f6809
   branch: rails8
   specs:
     radiant_page_reader_group_permissions (2.0.0.pre)
@@ -17,7 +17,7 @@ GIT
 
 GIT
   remote: https://github.com/dsatch/radiant-reader-extension.git
-  revision: ae2e2b0cd285a80411ceead9c9059558d6dded8b
+  revision: d98567639fa0e9940ba45070da5f656f6eb83217
   branch: rails8
   specs:
     radiant_reader (4.0.0.alpha)

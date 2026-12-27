@@ -10,6 +10,7 @@ The old extension had a library of its own, under Readers. This one adds limits 
 
 - **"Who can open this file?"** is asked when a file is uploaded, on a page's form or the Assets tab. It's always open to anyone unless someone chooses otherwise, on pages for some groups too.
 - **On the page form**, each file says who can open it, and can be changed there. It's saved with the page. A note shows if some of the page's readers can't open the file.
+- **"Only administrators and designers"** is for a file such as a list of people. Only they can choose it, see the file in the Assets tab, or open it.
 - **The limit belongs to the file**, wherever it's used, and covers its thumbnails.
 - **A visitor who follows a link** to a limited file is asked to sign in, then gets it. A reader in none of its groups is told which groups can open it. A picture they can't open just isn't shown.
 - **In the Assets tab**, limited files are marked, and there's a filter for them.

@@ -7,7 +7,10 @@ module RadiantDownloads
   module LimitedAsset
     extend ActiveSupport::Concern
 
-    CHOICES = %w[anyone signed_in groups].freeze
+    CHOICES = %w[anyone signed_in groups staff].freeze
+    # Only administrators and designers, who alone can choose it (Dean, 28
+    # December 2026), for a file such as a list of people.
+    STAFF = "staff".freeze
 
     # In place of the asset's own answer, which is always yes.
     module Closed
@@ -43,6 +46,8 @@ module RadiantDownloads
     def open_to?(reader)
       return true unless limited?
       return false unless reader&.activated?
+
+      return reader.is_admin? if access == STAFF
 
       reader.is_admin? || access == "signed_in" || group_ids.intersect?(reader.group_ids)
     end

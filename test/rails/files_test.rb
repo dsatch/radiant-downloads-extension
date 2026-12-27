@@ -108,6 +108,29 @@ class FilesTest < ActionDispatch::IntegrationTest
     assert_response :success
   end
 
+  test "a file only administrators and designers can open" do
+    @file = asset(text_file("people.txt", "Names"), access: "staff")
+    refused_picture
+    assert_response :forbidden
+    sign_in reader("Ann", groups: [@members])
+    get @file.address
+    assert_response :forbidden
+    refute_includes response.body, "Names"
+    assert_empty Asset.limited_for(Reader.find_by(name: "Ann")).where(id: @file.id)
+    ed = user("editor")
+    @file.update_columns(created_by_id: user("other").id)
+    { ed => 403, user("boss", admin: true) => 200, user("designer", designer: true) => 200 }.each do |who, status|
+      reset!
+      sign_in_user who
+      get @file.address
+      assert_equal status, response.status, who.login
+    end
+    viewer = RadiantDownloads::Viewer.new(ed)
+    @file.update_columns(created_by_id: ed.id)
+    refute viewer.may_limit?(@file), "nor can someone else open it up"
+    refute_includes viewer.choices, "staff"
+  end
+
   test "the assets extension won't serve one itself" do
     refute @file.public_file?
     routes = Rails.application.routes.recognize_path(asset.address)

@@ -11,6 +11,7 @@ en:
     anyone: "Anyone"
     signed_in: "Anyone signed in"
     groups: "Only these groups"
+    staff: "Only administrators and designers"
     nobody: "Nobody: its groups are gone"
     limited: "Limited"
     restricted_page: "This page is only for some groups, but a file open to anyone can be opened by anyone who has its address."

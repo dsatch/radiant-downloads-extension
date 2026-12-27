@@ -1,7 +1,7 @@
-<%# Who can open a file. prefix: the fields' name; groups: those to choose from. %>
+<%# Who can open a file. prefix: the fields' name; groups: those to choose from; choices: who can be chosen. %>
 <fieldset class="asset_access">
   <legend><%= t("radiant_downloads.who") %></legend>
-  <% RadiantDownloads::LimitedAsset::CHOICES.each do |choice| %>
+  <% choices.each do |choice| %>
     <% next if choice == "groups" && groups.empty? %>
     <label><%= radio_button_tag "#{prefix}[access]", choice, asset.access == choice, id: nil %> <%= t("radiant_downloads.#{choice}") %></label>
   <% end %>

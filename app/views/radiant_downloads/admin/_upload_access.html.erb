@@ -2,7 +2,7 @@
 <% include_stylesheet "radiant_downloads/admin" %>
 <% there = page.persisted? ? page : page.parent %>
 <%= hidden_field_tag "for_page", there&.id, id: nil %>
-<%= render "radiant_downloads/admin/access", prefix: "asset", asset: RadiantClipped::Asset.new, groups: viewer.groups(there) %>
+<%= render "radiant_downloads/admin/access", prefix: "asset", asset: RadiantClipped::Asset.new, groups: viewer.groups(there), choices: viewer.choices %>
 <p class="desc">
   <% if there&.restricted? %><%= t("radiant_downloads.restricted_page") %><% end %>
   <%= t("radiant_downloads.email_note") %>
