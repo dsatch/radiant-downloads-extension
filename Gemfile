@@ -11,6 +11,7 @@ gem "radiant_clipped", github: "dsatch/radiant-clipped-extension", branch: "rail
 # Users limited to their group's pages, tested with it.
 gem "radiant_page_reader_group_permissions", github: "dsatch/radiant-page_reader_group_permissions-extension", branch: "rails8"
 gem "sqlite3", ">= 2.1"
+gem "trilogy" # to test on MySQL
 
 gem "minitest", "~> 5.25"
 gem "rake"

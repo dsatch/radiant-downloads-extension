@@ -56,6 +56,8 @@ Each becomes an asset with the same groups. One with no groups was for anyone si
 
     bundle exec rake
 
+They use a temporary SQLite database. To run them on MySQL, make an empty database each time and name it in `TEST_DATABASE_URL`, such as `trilogy://root@127.0.0.1/downloads_test`.
+
 ## Acknowledgements
 
 William Ross of spanner ltd wrote the original. Benny Degezelle worked on it after that. Rails 8 version by Dean Satchell.
