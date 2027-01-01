@@ -30,3 +30,9 @@ en:
       fields:
         group:
           label: "Group"
+  site_tags:
+    group_downloads_each: { name: "Each of its files", said: "file limited to the group", place: "a group's file" }
+    group_if_downloads: { name: "It has files", said: "the group has files", said_not: "the group has no files" }
+    download_link: { name: "A link to the file", said: "a link to the file" }
+    download_name: { name: "The file's name", said: "the file's name" }
+    download_description: { name: "The file's description", said: "the file's description" }
