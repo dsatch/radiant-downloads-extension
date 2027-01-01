@@ -1,4 +1,5 @@
 require "radiant/extension"
+require "radiant_downloads/editor_forms"
 
 module RadiantDownloads
   # Downloads as a Radiant extension (Rails engine): assets that only
@@ -45,6 +46,7 @@ module RadiantDownloads
       }.each { |place, addition| place.prepend(addition) unless place < addition }
       ::Page.include(DownloadTags) unless ::Page < DownloadTags
       Engine.add_admin_regions
+      EditorForms.add
     end
 
     def self.add_admin_regions(admin = ::Radiant::AdminUI.instance)

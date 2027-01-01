@@ -20,3 +20,13 @@ en:
     not_limited: "Who can open %{files} wasn't changed: choose at least one group."
     sign_in: "Please sign in to open that file."
     denied: "Sorry: that file is for other groups."
+  # The page editor's form, in "Add from the site" (EditorForms).
+  site_forms:
+    group_files:
+      name: "A group's files"
+      about: "Every file limited to one group, the latest changed first"
+      said: "files for %{group}"
+      note: "Anybody who can open this page sees the list. Only people the files are limited to can open them. Pictures aren't listed."
+      fields:
+        group:
+          label: "Group"

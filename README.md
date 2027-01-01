@@ -15,6 +15,7 @@ The old extension had a library of its own, under Readers. This one adds limits 
 - **A visitor who follows a link** to a limited file is asked to sign in, then gets it. A reader in none of its groups is told which groups can open it. A picture they can't open just isn't shown.
 - **In the Assets tab**, limited files are marked, and there's a filter for them.
 - **Radius tags**: `r:group:downloads:each`, `r:reader:downloads:each` and the `r:download` tags are listed under Available Tags on the page form.
+- **A group's files**, in the page editor's **Add from the site** menu, lists them without writing tags. It needs the [CKEditor extension](https://github.com/dsatch/radiant-ck_editor_filter-extension).
 
 A limited picture doesn't show in emails, as nobody is signed in there.
 
